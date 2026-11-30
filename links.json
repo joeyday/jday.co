@@ -1802,9 +1802,15 @@
   {
     "id": 218,
     "path": "dog",
-    "target": "http://www.ferryhalim.com/orisinal/g3/dog.htm",
+    "target": "https://orisinal.com/g3/dog.htm",
     "created": "2009-11-04",
-    "clicks": 1
+    "clicks": 1,
+    "history": [
+      {
+        "target": "http://www.ferryhalim.com/orisinal/g3/dog.htm",
+        "replaced": "2026-11-30"
+      }
+    ]
   },
   {
     "id": 219,
@@ -3681,9 +3687,15 @@
   {
     "id": 417,
     "path": "0",
-    "target": "http://artblanc.deviantart.com/art/LaunchPad-Pro-160490165",
+    "target": "https://www.deviantart.com/artblanc/art/LaunchPad-Pro-160490165",
     "created": "2011-09-21",
-    "clicks": 47
+    "clicks": 47,
+    "history": [
+      {
+        "target": "http://artblanc.deviantart.com/art/LaunchPad-Pro-160490165",
+        "replaced": "2026-11-30"
+      }
+    ]
   },
   {
     "id": 418,
@@ -3900,7 +3912,8 @@
         "target": "http://www.amzn.com/B001GCUCF4?tag=joeyday-20",
         "replaced": "2026-11-09"
       }
-    ]
+    ],
+    "broken": true
   },
   {
     "id": 469,
