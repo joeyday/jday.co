@@ -69,10 +69,14 @@
   {
     "id": 9,
     "path": "wishlist",
-    "target": "https://www.amazon.com/registry/wishlist/3TP0N2GTB9U1Q?sort=priority",
+    "target": "https://www.amazon.com/hz/wishlist/ls/3TP0N2GTB9U1Q?sort=priority",
     "created": "2013-12-26",
     "clicks": 169,
     "history": [
+      {
+        "target": "https://www.amazon.com/registry/wishlist/3TP0N2GTB9U1Q?sort=priority",
+        "replaced": "2026-12-11"
+      },
       {
         "target": "http://www.amazon.com/registry/wishlist/3TP0N2GTB9U1Q?sort=priority",
         "replaced": "2026-10-07"
