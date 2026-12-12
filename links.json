@@ -2,10 +2,14 @@
   {
     "id": 8,
     "path": "wishlist/janene",
-    "target": "https://www.amazon.com/registry/wishlist/29N4WR3L01AXB?sort=priority",
+    "target": "https://www.amazon.com/hz/wishlist/ls/10OVQVXSO51Z4",
     "created": "2013-12-26",
     "clicks": 1545,
     "history": [
+      {
+        "target": "https://www.amazon.com/registry/wishlist/29N4WR3L01AXB?sort=priority",
+        "replaced": "2026-12-11"
+      },
       {
         "target": "http://www.amazon.com/registry/wishlist/29N4WR3L01AXB?sort=priority",
         "replaced": "2026-10-07"
