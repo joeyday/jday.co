@@ -2300,10 +2300,16 @@
   {
     "id": 267,
     "path": "ai",
-    "target": "http://www.flickr.com/photos/restlessglobetrotter/3824486278/sizes/l/",
+    "target": "https://www.flickr.com/photos/restlessglobetrotter/3824486278/sizes/l/",
     "created": "2010-03-20",
     "clicks": 1,
-    "broken": true
+    "history": [
+      {
+        "target": "http://www.flickr.com/photos/restlessglobetrotter/3824486278/sizes/l/",
+        "replaced": "2026-12-15"
+      }
+    ],
+    "approved": true
   },
   {
     "id": 268,
